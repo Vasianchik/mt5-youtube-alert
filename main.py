@@ -5,9 +5,9 @@ import yt_dlp
 import os
 
 # Загружаем переменные окружения (Render их подставит)
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-CHAT_ID = os.getenv("CHAT_ID")
-YOUTUBE_URL = os.getenv("YOUTUBE_URL")
+BOT_TOKEN = os.getenv("8449255924:AAG8ZkJzdzjh5Oabx_zqoLQFH1_foIFAeuI")
+CHAT_ID = os.getenv("2092804139")
+YOUTUBE_URL = os.getenv("https://www.youtube.com/watch?v=bX4Zu6YziFg")
 
 def send_telegram(msg: str):
     url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
